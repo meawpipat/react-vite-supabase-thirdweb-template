@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slide-in-from-bottom {
+    from {
+        transform: translateY(2rem);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-in {
+    animation-duration: 0.5s;
+    animation-fill-mode: both;
+}
+
+.fade-in {
+    animation-name: fade-in;
+}
+
+.slide-in-from-bottom-8 {
+    animation-name: slide-in-from-bottom;
+}
+
+.duration-700 {
+    animation-duration: 700ms;
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+/* Google Sign-in Button Styling */
+.tw-connect-button {
+    background-color: white !important;
+    border: 1px solid #dadce0 !important;
+    border-radius: 50px !important;
+    color: #1f1f1f !important;
+    font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    padding: 10px 12px !important;
+    height: 40px !important;
+    box-shadow: 0 1px 3px 0 rgba(60, 64, 67, 0.3) !important;
+    transition: all 0.2s ease-in-out !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.tw-connect-button:hover {
+    background-color: #f8f9fa !important;
+    box-shadow: 0 1px 3px 0 rgba(60, 64, 67, 0.3), 0 4px 8px 3px rgba(60, 64, 67, 0.15) !important;
+}
+
+.tw-connect-button:active {
+    background-color: #f1f3f4 !important;
+    box-shadow: 0 1px 3px 0 rgba(60, 64, 67, 0.3) !important;
+}
